@@ -41,7 +41,7 @@ const kevinroemer = {
         degree: "BS Information Technology",
         university: "USTP",
     },
-    currentlyWorking: "Miru",
+    currentlyWorking: "worldx",
     askMeAbout: ["Web Dev", "KevinRoemer", "Game Dev"],
     funFact: "I debug with console.log() "
 };
