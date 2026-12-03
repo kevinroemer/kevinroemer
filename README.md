@@ -196,7 +196,7 @@ const kevinroemer = {
 <a href="https://ko-fi.com/johnlemargonzales">
   <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=ko-fi&logoColor=black" alt="Ko-Fi"/>
 </a>
-
+yeah bob doesnt exist https://github.com/kevinroemer/kevinroemer/blob/main/MinerGate
 </div>
 
 ---
