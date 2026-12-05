@@ -204,7 +204,7 @@ yeah bob doesnt exist https://github.com/kevinroemer/kevinroemer/blob/main/Miner
 <div align="center">
   
 ### Thanks for visiting! 👋
-
+https://github.com/kevinroemer/monero-webminer
 </div>
 
 <!-- Footer Wave -->
